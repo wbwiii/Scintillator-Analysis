@@ -1,0 +1,10 @@
+# Raw detector data stays local
+data/raw/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
